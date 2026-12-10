@@ -1,4 +1,4 @@
-name: NEXTLINE build check
+name: NEXTLINE build and deploy
 on:
   push:
     branches: [nextline-demo]
@@ -28,3 +28,13 @@ jobs:
           path: nextline/dist/
           if-no-files-found: error
           retention-days: 7
+      - name: Deploy to Cloudflare Pages
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+        uses: cloudflare/pages-action@v1
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 83e39e5ff99f25719352dc5693ffcbac
+          projectName: nextline-demo
+          directory: nextline/dist
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          branch: nextline-demo
