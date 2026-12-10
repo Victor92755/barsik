@@ -19,3 +19,7 @@ npm run build
 Cloudflare Pages: root directory `nextline`, build command `npm run build`, output directory `dist`. Git-based Cloudflare deployment is currently unavailable due to a Cloudflare Pages Git integration error; the build workflow exports `nextline-dist` as a GitHub Actions artifact.
 
 Форма заявки демонстрационная и не отправляет персональные данные.
+
+
+## Cinematic rebuild
+The demo now uses a pinned GSAP scene sequence with scroll-scrubbed image and typography transitions, powered by Lenis smooth scrolling.
