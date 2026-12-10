@@ -1,6 +1,6 @@
 # NEXTLINE — cinematic website demo
 
-Демонстрационный сайт по мотивам референсного видео. Изолирован в каталоге `nextline/`; существующий проект Капитошка в корне репозитория не изменён.
+Демонстрационный сайт по мотивам референсного видео. Изолирован в каталоге `nextline/`; существующий проект в корне репозитория не изменён.
 
 ## Stack
 - React + Vite
@@ -16,6 +16,6 @@ npm run dev
 npm run build
 ```
 
-Для публикации через Cloudflare Pages укажите корневой каталог проекта `nextline`, команду сборки `npm run build` и каталог результата `dist`.
+Cloudflare Pages: root directory `nextline`, build command `npm run build`, output directory `dist`. Git-based Cloudflare deployment is currently unavailable due to a Cloudflare Pages Git integration error; the build workflow exports `nextline-dist` as a GitHub Actions artifact.
 
-Фотографии загружаются с Unsplash. Форма заявки демонстрационная и не отправляет персональные данные.
+Форма заявки демонстрационная и не отправляет персональные данные.
