@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Menu, X, ChevronDown, ShieldCheck, Truck, Wallet, Clock3 } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Menu, X, ShieldCheck, Truck, Wallet, Clock3 } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -122,7 +122,7 @@ function App() {
     </section>
 
     <section className="wide-photo">
-      <img className="parallax" src={photo('photo-150373 each')} alt=""/>
+      <img className="parallax" src={photo('photo-1503736334956-4c8f8e92946d')} alt=""/>
     </section>
 
     <section className="process section-pad" id="catalog">
