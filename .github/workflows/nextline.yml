@@ -6,6 +6,8 @@ on:
       - "nextline/**"
       - ".github/workflows/nextline.yml"
   workflow_dispatch:
+permissions:
+  contents: read
 concurrency:
   group: nextline-build-${{ github.ref }}
   cancel-in-progress: true
@@ -29,7 +31,6 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Deploy to Cloudflare Pages
-        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
         uses: cloudflare/pages-action@v1
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
