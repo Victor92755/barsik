@@ -31,11 +31,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Deploy to Cloudflare Pages
-        uses: cloudflare/pages-action@v1
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: 83e39e5ff99f25719352dc5693ffcbac
-          projectName: nextline-demo
-          directory: nextline/dist
-          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
-          branch: nextline-demo
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 83e39e5ff99f25719352dc5693ffcbac
+        run: npx --yes wrangler@latest pages deploy dist --project-name=nextline-demo --branch=nextline-demo
